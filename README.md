@@ -72,7 +72,7 @@ It also promotes the importance of pet adoption and giving animals a loving home
 
 ## 👩‍💻 Author
 
-**Aditi**
+**Pragati**
 
 Computer Science Engineering Student | Frontend Development Enthusiast
 
